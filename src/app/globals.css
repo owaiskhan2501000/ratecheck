@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Range slider styling */
+input[type="range"].rc-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 24px;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].rc-slider:focus {
+  outline: none;
+}
+
+input[type="range"].rc-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: linear-gradient(to right, #059669 var(--fill, 0%), #e2e8f0 var(--fill, 0%));
+}
+
+input[type="range"].rc-slider::-moz-range-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: #e2e8f0;
+}
+
+input[type="range"].rc-slider::-moz-range-progress {
+  height: 6px;
+  border-radius: 9999px;
+  background: #059669;
+}
+
+input[type="range"].rc-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  margin-top: -7px;
+  height: 20px;
+  width: 20px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 3px solid #059669;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.25);
+}
+
+input[type="range"].rc-slider::-moz-range-thumb {
+  height: 14px;
+  width: 14px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 3px solid #059669;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.25);
+}
+
+input[type="range"].rc-slider:focus-visible::-webkit-slider-thumb {
+  box-shadow: 0 0 0 4px rgba(5, 150, 105, 0.3);
+}
+
+input[type="range"].rc-slider:focus-visible::-moz-range-thumb {
+  box-shadow: 0 0 0 4px rgba(5, 150, 105, 0.3);
+}
+
+/* Hide number input spinners (sliders cover fine adjustment) */
+input[type="number"].rc-number::-webkit-outer-spin-button,
+input[type="number"].rc-number::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"].rc-number {
+  -moz-appearance: textfield;
+}
+
+/* Thin scrollbar for the sticky results column */
+.rc-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
