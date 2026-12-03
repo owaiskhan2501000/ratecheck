@@ -5,8 +5,8 @@
 
 export const SITE_CONFIG = {
   siteName: "RateCheck",
-  siteUrl: (process.env.NEXT_PUBLIC_SITE_URL || "https://ratecheck.vercel.app").replace(/\/+$/, ""),
-  supportUrl: "https://owaiskhan84.gumroad.com",
+  siteUrl: ([invalid URL]_PUBLIC_SITE_URL || "https://ratecheck-six.vercel.app").replace(/\/+$/, ""),
+  supportUrl: "https://owaiskhan84.gumroad.com/l/freelance-pricing-pack",
   contactEmail: "owaiskhan2501000@gmail.com",
   tagline: "Am I Undercharging? The Freelance Rate Reality Calculator",
   description:
@@ -30,11 +30,11 @@ export interface RecommendedTool {
 export const RECOMMENDED_TOOLS: RecommendedTool[] = [
   {
     id: "pricing-pack",
-    title: "Freelance Proposal, Contract & Pricing Pack ($12)",
+    title: "Freelance Pricing, Proposal & Contract Pack ($12)",
     description:
-      "Ready-to-use client proposal templates, a plain-English freelance contract, scope-creep clauses, and a pricing worksheet so you can send your new rate with confidence.",
-    href: "https://owaiskhan84.gumroad.com",
-    cta: "View the pack",
+      "3 editable Word templates (Winning Proposal, Plain-English Contract, Rate-Increase & Scope-Creep Scripts) plus an auto-calculating Excel Pricing & Quote Builder.",
+    href: "https://owaiskhan84.gumroad.com/l/freelance-pricing-pack",
+    cta: "Get the $12 Pack",
     badge: "Templates",
   },
   {
