@@ -5,7 +5,7 @@
 
 export const SITE_CONFIG = {
   siteName: "RateCheck",
-  siteUrl: ([invalid URL]_PUBLIC_SITE_URL || "https://ratecheck-six.vercel.app").replace(/\/+$/, ""),
+siteUrl: "https://ratecheck-six.vercel.app",
   supportUrl: "https://owaiskhan84.gumroad.com/l/freelance-pricing-pack",
   contactEmail: "owaiskhan2501000@gmail.com",
   tagline: "Am I Undercharging? The Freelance Rate Reality Calculator",
